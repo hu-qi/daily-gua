@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-11-30 · 仅链接汇总：Acorn – earn money running AI…](gua/2026-11-30.md) — 吃瓜指数 10/100（微）
+**最新一页**：[2026-12-02 · 仅链接汇总：Trusting AI-Written Proofs Ar…](gua/2026-12-02.md) — 吃瓜指数 10/100（微）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-02 | 仅链接汇总：Trusting AI-Written Proofs Ar… | 10（微） | [打开](gua/2026-12-02.md) |
 | 2026-11-30 | 仅链接汇总：Acorn – earn money running AI… | 10（微） | [打开](gua/2026-11-30.md) |
 | 2026-11-29 | 仅链接汇总：AI may soon change what it me… | 10（微） | [打开](gua/2026-11-29.md) |
 | 2026-11-28 | 仅链接汇总：Show HN: A web scraper for yo… | 10（微） | [打开](gua/2026-11-28.md) |
@@ -30,7 +31,6 @@
 | 2026-11-20 | 仅链接汇总：You can't spell ennui without… | 10（微） | [打开](gua/2026-11-20.md) |
 | 2026-11-19 | 仅链接汇总：AI cannot read between the li… | 10（微） | [打开](gua/2026-11-19.md) |
 | 2026-11-18 | 仅链接汇总：OpenAI launches GPT-6.2 Astra… | 10（微） | [打开](gua/2026-11-18.md) |
-| 2026-11-17 | 仅链接汇总：Extending separation logic to… | 10（微） | [打开](gua/2026-11-17.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
