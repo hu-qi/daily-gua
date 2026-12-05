@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-04 · 仅链接汇总：AI Agents Enable Mass Profili…](gua/2026-12-04.md) — 吃瓜指数 10/100（微）
+**最新一页**：[2026-12-05 · 仅链接汇总：YouTube to exclude AI-generat…](gua/2026-12-05.md) — 吃瓜指数 10/100（微）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-05 | 仅链接汇总：YouTube to exclude AI-generat… | 10（微） | [打开](gua/2026-12-05.md) |
 | 2026-12-04 | 仅链接汇总：AI Agents Enable Mass Profili… | 10（微） | [打开](gua/2026-12-04.md) |
 | 2026-12-03 | 仅链接汇总：AWS Context: a governed busin… | 10（微） | [打开](gua/2026-12-03.md) |
 | 2026-12-02 | 仅链接汇总：Trusting AI-Written Proofs Ar… | 10（微） | [打开](gua/2026-12-02.md) |
@@ -30,7 +31,6 @@
 | 2026-11-23 | 仅链接汇总：Frontier models need only one… | 10（微） | [打开](gua/2026-11-23.md) |
 | 2026-11-22 | 仅链接汇总：AWS local emulator created by… | 10（微） | [打开](gua/2026-11-22.md) |
 | 2026-11-21 | 仅链接汇总：ClawDOS – An AI coding agent … | 10（微） | [打开](gua/2026-11-21.md) |
-| 2026-11-20 | 仅链接汇总：You can't spell ennui without… | 10（微） | [打开](gua/2026-11-20.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
