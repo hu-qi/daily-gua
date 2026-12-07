@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-06 · 仅链接汇总：Effective Altruism Is Too Tie…](gua/2026-12-06.md) — 吃瓜指数 10/100（微）
+**最新一页**：[2026-12-07 · 仅链接汇总：Why do we fear AI? Article UR…](gua/2026-12-07.md) — 吃瓜指数 10/100（微）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-07 | 仅链接汇总：Why do we fear AI? Article UR… | 10（微） | [打开](gua/2026-12-07.md) |
 | 2026-12-06 | 仅链接汇总：Effective Altruism Is Too Tie… | 10（微） | [打开](gua/2026-12-06.md) |
 | 2026-12-05 | 仅链接汇总：YouTube to exclude AI-generat… | 10（微） | [打开](gua/2026-12-05.md) |
 | 2026-12-04 | 仅链接汇总：AI Agents Enable Mass Profili… | 10（微） | [打开](gua/2026-12-04.md) |
@@ -30,7 +31,6 @@
 | 2026-11-25 | 仅链接汇总：AI Engineer Code Summit 2026 … | 10（微） | [打开](gua/2026-11-25.md) |
 | 2026-11-24 | 仅链接汇总：I've never hunted for a softw… | 10（微） | [打开](gua/2026-11-24.md) |
 | 2026-11-23 | 仅链接汇总：Frontier models need only one… | 10（微） | [打开](gua/2026-11-23.md) |
-| 2026-11-22 | 仅链接汇总：AWS local emulator created by… | 10（微） | [打开](gua/2026-11-22.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
