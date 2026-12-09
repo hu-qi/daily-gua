@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:30:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:11:41 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-09 · 仅链接汇总：Solar-heated yak vests in Qin…</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-09.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-09.md</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+      <description>仅链接汇总：Solar-heated yak vests in Qin…（吃瓜指数 10/100 · 微）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-08 · 仅链接汇总：Dollar AI Article URL: https:…</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-08.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-19.md</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：AI cannot read between the li…（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-11-18 · 仅链接汇总：OpenAI launches GPT-6.2 Astra…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-11-18.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-18.md</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：OpenAI launches GPT-6.2 Astra…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>
