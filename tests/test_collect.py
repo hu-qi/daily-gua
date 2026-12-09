@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import pytest
+from src.agent.melons import melon_index
+from src.agent.render import render_markdown
+from src.agent.report import build_degraded_report
 from src.collect import web
 from src.collect.rss import FeedSpec, RssCollector, parse_feed
 from src.collect.service import collect
@@ -12,12 +15,26 @@ from src.common.config import Settings
 from src.common.http import HttpClient
 from tests.conftest import (
     ATOM_SAMPLE,
+    FIXED_NOW,
     RSS_SAMPLE,
     SEED_URL,
     FakeTransport,
     json_route,
     make_post,
 )
+
+HN_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Hacker News</title>
+<item>
+  <title>Show HN: 一个翻车现场</title>
+  <link>https://news.ycombinator.com/item?id=50820353</link>
+  <description><![CDATA[<a href="https://example.com/x">https://example.com/x</a> Points: 1 # Comments: 1]]></description>
+  <pubDate>Wed, 11 Nov 2026 02:00:00 +0000</pubDate>
+  <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">hnuser</dc:creator>
+</item>
+</channel></rss>
+"""
 
 
 def _client(transport: FakeTransport) -> HttpClient:
@@ -73,6 +90,38 @@ def test_parse_rss_and_atom():
     assert len(atom_posts) == 1
     assert atom_posts[0].url == "https://example.com/posts/2"
     assert atom_posts[0].author == "anon"
+
+
+def test_parse_feed_extracts_hn_metrics_and_raises_index():
+    posts = parse_feed(HN_SAMPLE, feed_name="hn")
+    assert len(posts) == 1
+    post = posts[0]
+    assert post.metrics.likes == 1
+    assert post.metrics.replies == 1
+    assert post.metrics.engagement == 3
+
+    score = melon_index(post, now=FIXED_NOW)
+    assert score.score == 40
+    assert score.breakdown == {"传播面": 0, "讨论热度": 5, "争议度": 25, "新鲜度": 10}
+
+
+def test_parse_feed_without_metrics_stays_zero_and_low_index():
+    posts = parse_feed(RSS_SAMPLE, feed_name="techcrunch")
+    post = posts[0]
+    assert post.metrics.likes == 0
+    assert post.metrics.replies == 0
+    assert post.metrics.engagement == 0
+
+    score = melon_index(post, now=FIXED_NOW)
+    assert score.score == 10
+    assert score.breakdown == {"传播面": 0, "讨论热度": 0, "争议度": 0, "新鲜度": 10}
+
+
+def test_report_marks_rss_metric_source():
+    post = parse_feed(HN_SAMPLE, feed_name="hn")[0]
+    report = build_degraded_report(post, candidates=[], date="2026-11-11", reason="测试降级")
+    assert report.meta.metric_source == "RSS 摘要解析"
+    assert "指标来源：RSS 摘要解析" in render_markdown(report)
 
 
 def test_rss_collector_tolerates_broken_feed():

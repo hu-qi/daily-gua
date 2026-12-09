@@ -58,6 +58,7 @@ class ReportMeta:
     generated_by: str = "llm"  # llm | manual | degraded
     llm_model: str = ""
     parsed_from: str = ""
+    metric_source: str = ""  # 互动指标来源（如「RSS 摘要解析」；空串表示未标注）
     collected_at: str = ""
     sources_used: tuple[str, ...] = ()
     warnings: tuple[str, ...] = ()
@@ -271,6 +272,13 @@ def melon_suggestion(llm_score: Any, deterministic: MelonScore) -> str:
     return f"{coerced}/100（偏差 {coerced - deterministic.score:+d}，已忽略）"
 
 
+def _metric_source(post: Post) -> str:
+    """标注互动指标的采集来源；RSS 摘要解析到非零互动时明示，便于读者核对。"""
+    if post.source == "rss" and post.metrics.engagement > 0:
+        return "RSS 摘要解析"
+    return ""
+
+
 def _to_candidates(breakdowns: list[Any]) -> tuple[Candidate, ...]:
     items: list[Candidate] = []
     for item in breakdowns[:MAX_CANDIDATES]:
@@ -360,6 +368,7 @@ def build_report(
             generated_by=generated_by,
             llm_model=base_meta.llm_model,
             parsed_from=base_meta.parsed_from or str(payload.get("_parsed_from") or ""),
+            metric_source=base_meta.metric_source or _metric_source(primary),
             collected_at=base_meta.collected_at,
             sources_used=base_meta.sources_used,
             warnings=base_meta.warnings,
@@ -437,6 +446,7 @@ def build_degraded_report(
             generated_by="degraded",
             llm_model=base.llm_model,
             parsed_from="none",
+            metric_source=base.metric_source or _metric_source(primary),
             collected_at=base.collected_at,
             sources_used=base.sources_used,
             warnings=base.warnings,
