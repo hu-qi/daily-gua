@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:11:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:57:30 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-10 · 仅链接汇总：Show HN: A7s – An alternative…</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-10.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-10.md</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
+      <description>仅链接汇总：Show HN: A7s – An alternative…（吃瓜指数 10/100 · 微）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-09 · 仅链接汇总：Solar-heated yak vests in Qin…</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-09.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-20.md</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：You can't spell ennui without…（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-11-19 · 仅链接汇总：AI cannot read between the li…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-11-19.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-19.md</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：AI cannot read between the li…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>

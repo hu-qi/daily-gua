@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-09 · 仅链接汇总：Solar-heated yak vests in Qin…](gua/2026-12-09.md) — 吃瓜指数 10/100（微）
+**最新一页**：[2026-12-10 · 仅链接汇总：Show HN: A7s – An alternative…](gua/2026-12-10.md) — 吃瓜指数 10/100（微）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-10 | 仅链接汇总：Show HN: A7s – An alternative… | 10（微） | [打开](gua/2026-12-10.md) |
 | 2026-12-09 | 仅链接汇总：Solar-heated yak vests in Qin… | 10（微） | [打开](gua/2026-12-09.md) |
 | 2026-12-08 | 仅链接汇总：Dollar AI Article URL: https:… | 10（微） | [打开](gua/2026-12-08.md) |
 | 2026-12-07 | 仅链接汇总：Why do we fear AI? Article UR… | 10（微） | [打开](gua/2026-12-07.md) |
@@ -30,7 +31,6 @@
 | 2026-11-28 | 仅链接汇总：Show HN: A web scraper for yo… | 10（微） | [打开](gua/2026-11-28.md) |
 | 2026-11-27 | 仅链接汇总：AI Watchdogs India: A Coordin… | 10（微） | [打开](gua/2026-11-27.md) |
 | 2026-11-26 | 仅链接汇总：The AI Layoff Alibi: Capex Ca… | 10（微） | [打开](gua/2026-11-26.md) |
-| 2026-11-25 | 仅链接汇总：AI Engineer Code Summit 2026 … | 10（微） | [打开](gua/2026-11-25.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
