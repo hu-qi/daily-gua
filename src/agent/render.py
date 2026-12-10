@@ -127,6 +127,8 @@ def render_markdown(report: GuaReport) -> str:
     parts.append(f"- 加工方式：{meta.label}" + (model_hint if meta.generated_by == "llm" else ""))
     if meta.parsed_from:
         parts.append(f"- 解析路径：{meta.parsed_from}")
+    if meta.metric_source:
+        parts.append(f"- 指标来源：{meta.metric_source}")
     if meta.collected_at:
         parts.append(f"- 数据时点：{meta.collected_at}")
     if meta.downgrade_reason:

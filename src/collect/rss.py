@@ -1,11 +1,12 @@
 """RSS / Atom 公开源采集（凭据完全缺失时的兜底通道）。
 
-RSS 只有标题、摘要与链接，没有互动指标；rank 层会把零指标帖子排在 X 帖子之后，
-仅当 X 通道无结果时才会成为当日主角。
+RSS 条目通常没有互动指标；若摘要文本携带 Hacker News 的 ``Points`` / ``Comments``
+公开数字，则抽取进 ``Metrics``，让降级期的吃瓜指数反映真实热度。字段缺失时保持零指标。
 """
 
 from __future__ import annotations
 
+import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -13,7 +14,7 @@ from email.utils import parsedate_to_datetime
 from typing import Any
 
 from ..common.http import HttpClient, HttpError
-from ..common.models import Post
+from ..common.models import Metrics, Post
 
 
 @dataclass(frozen=True)
@@ -78,15 +79,22 @@ def _parse_date(raw: str) -> datetime:
 
 def _clean(text: str, limit: int = 600) -> str:
     """压平 HTML 残留与多余空白，保留可读摘要。"""
-    import re
-
     plain = re.sub(r"<[^>]+>", " ", text or "")
     plain = re.sub(r"\s+", " ", plain).strip()
     return plain[:limit]
 
 
+def _parse_metrics(text: str) -> Metrics:
+    """从摘要文本抽取 HN 互动数字；缺失或解析失败返回全零 ``Metrics``（不猜测、不补数）。"""
+    points = re.search(r"Points:\s*(\d+)", text or "", flags=re.IGNORECASE)
+    comments = re.search(r"Comments:\s*(\d+)", text or "", flags=re.IGNORECASE)
+    likes = int(points.group(1)) if points else 0
+    replies = int(comments.group(1)) if comments else 0
+    return Metrics(likes=likes, replies=replies)
+
+
 def parse_feed(xml_text: str, *, feed_name: str = "rss", limit: int = 30) -> list[Post]:
-    """解析 RSS 2.0 / Atom，返回统一 Post（无互动指标）。"""
+    """解析 RSS 2.0 / Atom，返回统一 Post（摘要含 HN 指标时写入 metrics）。"""
     if not xml_text.strip():
         return []
     try:
@@ -111,6 +119,7 @@ def parse_feed(xml_text: str, *, feed_name: str = "rss", limit: int = 30) -> lis
                 author=author or feed_name,
                 text=f"{title}\n{_clean(summary)}".strip(),
                 created_at=_parse_date(published),
+                metrics=_parse_metrics(summary),
                 source="rss",
             )
         )
