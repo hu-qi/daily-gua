@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:58:13 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-11 · 仅链接汇总：Ask HN: Given the apparent ri…</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-11.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-11.md</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 +0000</pubDate>
+      <description>仅链接汇总：Ask HN: Given the apparent ri…（吃瓜指数 43/100 · 温）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-10 · 仅链接汇总：Show HN: A7s – An alternative…</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-10.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-21.md</guid>
       <pubDate>Sat, 21 Nov 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：ClawDOS – An AI coding agent …（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-11-20 · 仅链接汇总：You can't spell ennui without…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-11-20.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-20.md</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：You can't spell ennui without…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>

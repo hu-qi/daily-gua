@@ -1,11 +1,323 @@
 {
   "version": 1,
-  "captured_at": "2026-12-10T14:57:30.214502+00:00",
+  "captured_at": "2026-12-11T15:58:13.948793+00:00",
   "posts": {
-    "https://aidemos.atmeta.com/tribev2": {
-      "url": "https://aidemos.atmeta.com/tribev2",
-      "author": "ustad",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://proton.me/blog/lumo-code-api": {
+      "url": "https://proton.me/blog/lumo-code-api",
+      "author": "HelloUsername",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://macondo.xword.club": {
+      "url": "https://macondo.xword.club/",
+      "author": "indigodaddy",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game": {
+      "url": "https://www.anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/",
+      "author": "speckx",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://aicompanies.trade": {
+      "url": "https://aicompanies.trade/",
+      "author": "razvansarca",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://github.com/pandra-io/pandra": {
+      "url": "https://github.com/pandra-io/pandra/",
+      "author": "itaysk",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.reddit.com/r/aigamedev/comments/1yid110/at_least_8_games_with_documented_ai_usage_were": {
+      "url": "https://www.reddit.com/r/aigamedev/comments/1yid110/at_least_8_games_with_documented_ai_usage_were/",
+      "author": "doener",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://spectrum.ieee.org/aurora-energy-flexible-data-center": {
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "author": "rbanffy",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.aicredits.space": {
+      "url": "https://www.aicredits.space/",
+      "author": "AsDivyansh",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "x:2131154526279184709": {
+      "url": "https://twitter.com/Reuters/status/2131154526279184709",
+      "author": "xlmnxp",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://ironwright.genvibe.app": {
+      "url": "https://ironwright.genvibe.app/",
+      "author": "tvali",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://swarmhotline.org": {
+      "url": "https://swarmhotline.org/",
+      "author": "0x79de",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://ethicalaidepartures.fyi": {
+      "url": "https://ethicalaidepartures.fyi",
+      "author": "aja12",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership": {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "author": "dvaplima",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://getpleione.com/en": {
+      "url": "https://getpleione.com/en",
+      "author": "octemberr",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords": {
+      "url": "https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/",
+      "author": "deepthings",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 5,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://dnhkng.github.io/posts/platos-key-attention": {
+      "url": "https://dnhkng.github.io/posts/platos-key-attention/",
+      "author": "mrkn1",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://arxiv.org/abs/2612.17333": {
+      "url": "https://arxiv.org/abs/2612.17333",
+      "author": "Betelbuddy",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.synaplan.com": {
+      "url": "https://www.synaplan.com",
+      "author": "eva_fly99",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai": {
+      "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+      "author": "pierreneter",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "x:2131396859348337018": {
+      "url": "https://twitter.com/ID_AA_Carmack/status/2131396859348337018",
+      "author": "tosh",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf": {
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+      "author": "Fe2O3",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data": {
+      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+      "author": "pseudolus",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://news.ycombinator.com/item": {
+      "url": "https://news.ycombinator.com/item?id=50853638",
+      "author": "rDr4g0n",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance": {
+      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "author": "Vaslo",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": {
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "author": "Lauren Feiner",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -15,10 +327,49 @@
         "bookmarks": 0
       }
     },
-    "https://ringleader.dev/blog/introducing-ringleader": {
-      "url": "https://ringleader.dev/blog/introducing-ringleader/",
-      "author": "gmays",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://nablaone.github.io/advent-of-slop-08-learning-languages": {
+      "url": "https://nablaone.github.io/advent-of-slop-08-learning-languages/",
+      "author": "nablaone",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly": {
+      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "author": "colonCapitalDee",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://github.com/banksythequantLab/agent-coin": {
+      "url": "https://github.com/banksythequantLab/agent-coin",
+      "author": "banksythequant",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "author": "Sean Hollister",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -28,10 +379,10 @@
         "bookmarks": 0
       }
     },
-    "https://webrail.dev": {
-      "url": "https://webrail.dev/",
-      "author": "JeongwonAhn",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": {
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "author": "David Pierce",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -41,10 +392,10 @@
         "bookmarks": 0
       }
     },
-    "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e": {
-      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e?link_source=ta_bluesky_link&taid=6b19fdf1c231e3000155de0e&utm_campaign=trueanthem&utm_medium=social&utm_source=bluesky",
-      "author": "mooreds",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": {
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "author": "Allison Johnson",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -54,10 +405,10 @@
         "bookmarks": 0
       }
     },
-    "https://secmomo.fangcunleap.com": {
-      "url": "https://secmomo.fangcunleap.com/",
-      "author": "mayziem",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "author": "Jay Peters",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -67,10 +418,10 @@
         "bookmarks": 0
       }
     },
-    "https://github.com/fairpr/fairpr": {
-      "url": "https://github.com/fairpr/fairpr",
-      "author": "asifnazeer24",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "author": "Emma Roth",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -80,192 +431,10 @@
         "bookmarks": 0
       }
     },
-    "https://arxiv.org/abs/2612.15283": {
-      "url": "https://arxiv.org/abs/2612.15283",
-      "author": "simonpure",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/erdemozkan/AISlope": {
-      "url": "https://github.com/erdemozkan/AISlope",
-      "author": "serdemozkan",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai": {
-      "url": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai",
-      "author": "ManWith2Plans",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "author": "odig",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://mlq.ai/news/andon-labs-gave-15-ai-run-businesses-1000-each-and-none-made-a-profit": {
-      "url": "https://mlq.ai/news/andon-labs-gave-15-ai-run-businesses-1000-each-and-none-made-a-profit/",
-      "author": "frans",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://callmeloui.github.io/dulling-index": {
-      "url": "https://callmeloui.github.io/dulling-index/",
-      "author": "callmeloui",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://a7s.ai": {
-      "url": "https://a7s.ai/",
-      "author": "blacktechnology",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://getalesia.com/en": {
-      "url": "https://getalesia.com/en",
-      "author": "danishshakeel",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://cactorial.com": {
-      "url": "https://cactorial.com/",
-      "author": "mattront",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout": {
-      "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
-      "author": "Brajeshwar",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://watershed.com/blog/openai-emissions": {
-      "url": "https://watershed.com/blog/openai-emissions",
-      "author": "ford",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://innerfirez.github.io/posts/automating-reverse-engineering-pwnring": {
-      "url": "https://innerfirez.github.io/posts/automating-reverse-engineering-pwnring/",
-      "author": "wompapumpum",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3": {
-      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3",
-      "author": "odig",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664": {
-      "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
-      "author": "pavel_lishin",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61": {
-      "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61",
-      "author": "odig",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "author": "Jay Peters",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -278,7 +447,7 @@
     "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
       "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
       "author": "Victoria Song",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -288,10 +457,10 @@
         "bookmarks": 0
       }
     },
-    "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models": {
-      "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
-      "author": "rzk",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": {
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "author": "Yael Grauer",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -301,205 +470,10 @@
         "bookmarks": 0
       }
     },
-    "https://www.youtube.com/watch": {
-      "url": "https://www.youtube.com/watch?v=NcKAQjqqJBI",
-      "author": "Harish_0089",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://motionsdk.dev": {
-      "url": "https://motionsdk.dev",
-      "author": "ajainvivek",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html": {
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "author": "thevilish",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal": {
-      "url": "https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal",
-      "author": "max-t-dev",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://aotearoamusiccharts.co.nz/pages/ai-in-the-charts": {
-      "url": "https://aotearoamusiccharts.co.nz/pages/ai-in-the-charts",
-      "author": "DeepLogin",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.unite.ai/is-your-employees-fear-of-ai-good-for-your-company": {
-      "url": "https://www.unite.ai/is-your-employees-fear-of-ai-good-for-your-company/",
-      "author": "50kIters",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use": {
-      "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
-      "author": "tarsinge",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "author": "Stevie Bonifield",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "author": "Terrence O’Brien",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "author": "Robert Hart",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "author": "Robert Hart",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "author": "Jay Peters",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "author": "Emma Roth",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": {
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "author": "Emma Roth",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "author": "Lauren Feiner",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "author": "Emma Roth",
-      "captured_at": "2026-12-10T14:57:30.214502+00:00",
+    "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "author": "Nilay Patel",
+      "captured_at": "2026-12-11T15:58:13.948793+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
