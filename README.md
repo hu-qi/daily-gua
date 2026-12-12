@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-11 · 仅链接汇总：Ask HN: Given the apparent ri…](gua/2026-12-11.md) — 吃瓜指数 43/100（温）
+**最新一页**：[2026-12-12 · 仅链接汇总：Anthropic's Kaplan: almost al…](gua/2026-12-12.md) — 吃瓜指数 42/100（温）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-12 | 仅链接汇总：Anthropic's Kaplan: almost al… | 42（温） | [打开](gua/2026-12-12.md) |
 | 2026-12-11 | 仅链接汇总：Ask HN: Given the apparent ri… | 43（温） | [打开](gua/2026-12-11.md) |
 | 2026-12-10 | 仅链接汇总：Show HN: A7s – An alternative… | 10（微） | [打开](gua/2026-12-10.md) |
 | 2026-12-09 | 仅链接汇总：Solar-heated yak vests in Qin… | 10（微） | [打开](gua/2026-12-09.md) |
@@ -30,7 +31,6 @@
 | 2026-11-30 | 仅链接汇总：Acorn – earn money running AI… | 10（微） | [打开](gua/2026-11-30.md) |
 | 2026-11-29 | 仅链接汇总：AI may soon change what it me… | 10（微） | [打开](gua/2026-11-29.md) |
 | 2026-11-28 | 仅链接汇总：Show HN: A web scraper for yo… | 10（微） | [打开](gua/2026-11-28.md) |
-| 2026-11-27 | 仅链接汇总：AI Watchdogs India: A Coordin… | 10（微） | [打开](gua/2026-11-27.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
