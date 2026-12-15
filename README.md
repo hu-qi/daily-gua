@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-14 · 仅链接汇总：All I want for Christmas is a…](gua/2026-12-14.md) — 吃瓜指数 40/100（温）
+**最新一页**：[2026-12-16 · 仅链接汇总：Nvidia Nemotron 3.5 Decision …](gua/2026-12-16.md) — 吃瓜指数 40/100（温）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-16 | 仅链接汇总：Nvidia Nemotron 3.5 Decision … | 40（温） | [打开](gua/2026-12-16.md) |
 | 2026-12-14 | 仅链接汇总：All I want for Christmas is a… | 40（温） | [打开](gua/2026-12-14.md) |
 | 2026-12-13 | 仅链接汇总：After outcry, Chamberlain dec… | 3（微） | [打开](gua/2026-12-13.md) |
 | 2026-12-12 | 仅链接汇总：Anthropic's Kaplan: almost al… | 42（温） | [打开](gua/2026-12-12.md) |
@@ -30,7 +31,6 @@
 | 2026-12-04 | 仅链接汇总：AI Agents Enable Mass Profili… | 10（微） | [打开](gua/2026-12-04.md) |
 | 2026-12-03 | 仅链接汇总：AWS Context: a governed busin… | 10（微） | [打开](gua/2026-12-03.md) |
 | 2026-12-02 | 仅链接汇总：Trusting AI-Written Proofs Ar… | 10（微） | [打开](gua/2026-12-02.md) |
-| 2026-11-30 | 仅链接汇总：Acorn – earn money running AI… | 10（微） | [打开](gua/2026-11-30.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->
