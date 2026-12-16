@@ -13,11 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-16 · 仅链接汇总：Nvidia Nemotron 3.5 Decision …](gua/2026-12-16.md) — 吃瓜指数 40/100（温）
+**最新一页**：[2026-12-16 · 仅链接汇总：10 years after "stop training…](gua/2026-12-16.md) — 吃瓜指数 55/100（温）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-16 | 仅链接汇总：Nvidia Nemotron 3.5 Decision … | 40（温） | [打开](gua/2026-12-16.md) |
+| 2026-12-16 | 仅链接汇总：10 years after "stop training… | 55（温） | [打开](gua/2026-12-16.md) |
 | 2026-12-14 | 仅链接汇总：All I want for Christmas is a… | 40（温） | [打开](gua/2026-12-14.md) |
 | 2026-12-13 | 仅链接汇总：After outcry, Chamberlain dec… | 3（微） | [打开](gua/2026-12-13.md) |
 | 2026-12-12 | 仅链接汇总：Anthropic's Kaplan: almost al… | 42（温） | [打开](gua/2026-12-12.md) |
