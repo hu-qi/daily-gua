@@ -13,10 +13,11 @@
 
 <!-- GUA:INDEX:START -->
 
-**最新一页**：[2026-12-18 · 仅链接汇总："Using AI is mandatory. Refus…](gua/2026-12-18.md) — 吃瓜指数 45/100（温）
+**最新一页**：[2026-12-19 · GPT-6.3 被玩成监控机器](gua/2026-12-19.md) — 吃瓜指数 2/100（微）
 
 | 日期 | 头条 | 吃瓜指数 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-19 | GPT-6.3 被玩成监控机器 | 2（微） | [打开](gua/2026-12-19.md) |
 | 2026-12-18 | 仅链接汇总："Using AI is mandatory. Refus… | 45（温） | [打开](gua/2026-12-18.md) |
 | 2026-12-17 | 仅链接汇总：AI is getting smarter — and b… | 6（微） | [打开](gua/2026-12-17.md) |
 | 2026-12-16 | 仅链接汇总：10 years after "stop training… | 55（温） | [打开](gua/2026-12-16.md) |
@@ -30,7 +31,6 @@
 | 2026-12-07 | 仅链接汇总：Why do we fear AI? Article UR… | 10（微） | [打开](gua/2026-12-07.md) |
 | 2026-12-06 | 仅链接汇总：Effective Altruism Is Too Tie… | 10（微） | [打开](gua/2026-12-06.md) |
 | 2026-12-05 | 仅链接汇总：YouTube to exclude AI-generat… | 10（微） | [打开](gua/2026-12-05.md) |
-| 2026-12-04 | 仅链接汇总：AI Agents Enable Mass Profili… | 10（微） | [打开](gua/2026-12-04.md) |
 
 更早的瓜报见[归档站](https://hu-qi.github.io/daily-gua/)或 `gua/` 目录。
 <!-- GUA:INDEX:END -->

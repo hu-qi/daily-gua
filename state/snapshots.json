@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "captured_at": "2026-12-18T06:04:27.918741+00:00",
+  "captured_at": "2026-12-19T05:51:15.872265+00:00",
   "posts": {
-    "x:2133715280073244967": {
-      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
-      "author": "Garbage",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "author": "Jay Peters",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
-        "likes": 2,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -15,12 +15,12 @@
         "bookmarks": 0
       }
     },
-    "https://world.hey.com/kostac/spot-the-slop-a-ui-designer-s-guide-to-fixing-ai-defaults-4c448c9c": {
-      "url": "https://world.hey.com/kostac/spot-the-slop-a-ui-designer-s-guide-to-fixing-ai-defaults-4c448c9c",
-      "author": "logn",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "author": "Jay Peters",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
-        "likes": 1,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -28,168 +28,12 @@
         "bookmarks": 0
       }
     },
-    "https://blog.triplelog.com/a-game-ai-written-in-z-index": {
-      "url": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
-      "author": "HermanMartinus",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "author": "Robert Hart",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.bbc.com/news/articles/cm879zv1v791o": {
-      "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
-      "author": "geox",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/SikamikanikoBG/patzer": {
-      "url": "https://github.com/SikamikanikoBG/patzer",
-      "author": "arsenapostolov",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://support.servicenow.com/kb": {
-      "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-      "author": "wondersky",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930": {
-      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
-      "author": "ViktorRay",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://open.bot": {
-      "url": "https://open.bot",
-      "author": "rmason",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://pilgrima.ge/p/where-the-feel-comes-from": {
-      "url": "https://pilgrima.ge/p/where-the-feel-comes-from",
-      "author": "momentmaker",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.science.org/content/article/breakthrough-2026": {
-      "url": "https://www.science.org/content/article/breakthrough-2026",
-      "author": "geox",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17": {
-      "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
-      "author": "wondersky",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 4,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
-      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "author": "firesteelrain",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://hemanth1999k.github.io/ai-code-review": {
-      "url": "https://hemanth1999k.github.io/ai-code-review/",
-      "author": "hemanth2k",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://keithbrown.com/ai-native-dictionary-2027": {
-      "url": "https://keithbrown.com/ai-native-dictionary-2027",
-      "author": "tech-pulse",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026": {
-      "url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
-      "author": "shandonghengji",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -200,35 +44,9 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "author": "Justine Calma",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties": {
-      "url": "https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0",
-      "author": "mustache_kimono",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/jamesmurdza/awesome-ai-sandboxes": {
-      "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes/",
-      "author": "jamesmurdza",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -239,126 +57,9 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "author": "Robert Hart",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.youtube.com/watch": {
-      "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-      "author": "mgh2",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act": {
-      "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-      "author": "thisislife2",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://papers.ssrn.com/sol3/papers.cfm": {
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-      "author": "georgeven",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search": {
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "author": "hn_acker",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 7,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand": {
-      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "author": "SLHamlet",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 8,
-        "replies": 4,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html": {
-      "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
-      "author": "mikhael",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 8,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://unemploymentlabs.com/checkpoint-forensics-2": {
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
-      "author": "gmays",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://aiautomationforbeginners.com": {
-      "url": "https://aiautomationforbeginners.com",
-      "author": "summitships",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide": {
-      "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
-      "author": "petethomas",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 3,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -369,48 +70,9 @@
     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
       "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "author": "Lauren Feiner",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://news.ycombinator.com/item": {
-      "url": "https://news.ycombinator.com/item?id=50943354",
-      "author": "silver92bullet",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers": {
-      "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "author": "MaxMussio",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.bbc.com/news/articles/c6kg7leedxvlo": {
-      "url": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
-      "author": "1659447091",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 4,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -421,7 +83,7 @@
     "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "author": "Nilay Patel",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -434,7 +96,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "author": "Stevie Bonifield",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -447,33 +109,7 @@
     "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "author": "Mia Sato",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "author": "Lauren Feiner",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "author": "Hayden Field",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -486,20 +122,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "author": "Stevie Bonifield",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "author": "Jess Weatherbed",
-      "captured_at": "2026-12-18T06:04:27.918741+00:00",
+      "captured_at": "2026-12-19T05:51:15.872265+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
