@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:48:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:40:33 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-21 · OpenAI叫停实验，护栏之争升温</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-21.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-21.md</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+      <description>OpenAI叫停实验，护栏之争升温（吃瓜指数 55/100 · 温）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-20 · 美水厂遭袭恶意软件疑AI编写</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-20.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-30.md</guid>
       <pubDate>Mon, 30 Nov 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：Acorn – earn money running AI…（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-11-29 · 仅链接汇总：AI may soon change what it me…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-11-29.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-11-29.md</guid>
-      <pubDate>Sun, 29 Nov 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：AI may soon change what it me…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>

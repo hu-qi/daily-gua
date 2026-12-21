@@ -1,50 +1,24 @@
 {
   "version": 1,
-  "captured_at": "2026-12-20T05:48:38.387751+00:00",
+  "captured_at": "2026-12-21T06:40:33.254808+00:00",
   "posts": {
-    "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22": {
-      "url": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
-      "author": "jakelazaroff",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176": {
+      "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+      "author": "billybuckwheat",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 3,
-        "replies": 0,
+        "likes": 4,
+        "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
         "bookmarks": 0
       }
     },
-    "https://capy.run": {
-      "url": "https://capy.run/",
-      "author": "yanguango",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://learn.pollium.io": {
-      "url": "https://learn.pollium.io/",
-      "author": "rodyherrera",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://dyz.io/en/singularity": {
-      "url": "https://dyz.io/en/singularity/",
-      "author": "dyzdyz010",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://tinycrab.itch.io/terminal-game-mood/devlog/1888239/another-experiment-in-anti-sloppy-ai-game-development": {
+      "url": "https://tinycrab.itch.io/terminal-game-mood/devlog/1888239/another-experiment-in-anti-sloppy-ai-game-development",
+      "author": "crabtreez",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 2,
         "replies": 0,
@@ -54,10 +28,10 @@
         "bookmarks": 0
       }
     },
-    "https://tokenppr.com": {
-      "url": "https://tokenppr.com/",
-      "author": "theRealestAEP",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd": {
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+      "author": "saikatsg",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 2,
         "replies": 0,
@@ -67,65 +41,39 @@
         "bookmarks": 0
       }
     },
-    "https://sophronresearch.org/singularity-sycophancy": {
-      "url": "https://sophronresearch.org/singularity-sycophancy/",
-      "author": "cma",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target": {
-      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-      "author": "aleksivirtanen",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://posthog.com/blog/ai-observability-vs-ai-evals": {
-      "url": "https://posthog.com/blog/ai-observability-vs-ai-evals",
-      "author": "eigenBasis",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko": {
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-      "author": "YeGoblynQueenne",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community": {
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "author": "peter_d_sherman",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.youtube.com/watch": {
+      "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
+      "author": "soraminazuki",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 5,
         "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.napster.com": {
+      "url": "https://www.napster.com",
+      "author": "s20n",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 4,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://codinginparadise.org/humanistic-ai": {
+      "url": "https://codinginparadise.org/humanistic-ai",
+      "author": "bradneuberg",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 1,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
@@ -134,23 +82,114 @@
     },
     "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded": {
       "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "author": "gnabgib",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "author": "geox",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 5,
-        "replies": 12,
+        "likes": 2,
+        "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
         "bookmarks": 0
       }
     },
-    "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs": {
-      "url": "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
-      "author": "gnabgib",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://itsfoss.com/hugging-face-decentralized-alternatives": {
+      "url": "https://itsfoss.com/hugging-face-decentralized-alternatives/",
+      "author": "long____cat",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl": {
+      "url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
+      "author": "xzasdfghjkl",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 4,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics": {
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "author": "acossta",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://github.com/sigmashakeinc/sigmashake": {
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "author": "cavalrytactics",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18": {
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "author": "enjoyyourlife",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 14,
+        "replies": 6,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12": {
+      "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+      "author": "noahtremblay",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://airiskrepo.com": {
+      "url": "https://airiskrepo.com/",
+      "author": "frohrer",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://github.com/junobustos/pesto": {
+      "url": "https://github.com/junobustos/pesto",
+      "author": "junofig",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 3,
         "replies": 1,
         "reposts": 0,
         "quotes": 0,
@@ -158,10 +197,23 @@
         "bookmarks": 0
       }
     },
-    "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471": {
-      "url": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
-      "author": "selami1983",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee": {
+      "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee",
+      "author": "olivierlandry",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai": {
+      "url": "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai",
+      "author": "colin-higgins",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 3,
         "replies": 2,
@@ -171,12 +223,12 @@
         "bookmarks": 0
       }
     },
-    "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk": {
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "author": "gnabgib",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc": {
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "author": "snikolaev",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 6,
+        "likes": 2,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -184,10 +236,10 @@
         "bookmarks": 0
       }
     },
-    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "author": "Nilay Patel",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "author": "Richard Lawler",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -197,10 +249,10 @@
         "bookmarks": 0
       }
     },
-    "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities": {
-      "url": "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities",
-      "author": "vzhirnov",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://sillybench.com": {
+      "url": "https://sillybench.com/",
+      "author": "Jash271",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 2,
         "replies": 0,
@@ -210,130 +262,39 @@
         "bookmarks": 0
       }
     },
-    "x:2133665154470683001": {
-      "url": "https://twitter.com/eladgil/status/2133665154470683001",
-      "author": "gemanor",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "author": "nreece",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 2,
-        "replies": 0,
+        "likes": 188,
+        "replies": 85,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
         "bookmarks": 0
       }
     },
-    "https://merlonwaf.com": {
-      "url": "https://merlonwaf.com/",
-      "author": "senti_sentient",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "author": "ianrahman",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 2,
-        "replies": 0,
+        "likes": 15,
+        "replies": 5,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
         "bookmarks": 0
       }
     },
-    "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790": {
-      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
-      "author": "kristianp",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": {
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "author": "myth_drannon",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://aiplandiff.com": {
-      "url": "https://aiplandiff.com/",
-      "author": "hgchenggong",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai": {
-      "url": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
-      "author": "rbanffy",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://yeartree.app/agentgarden": {
-      "url": "https://yeartree.app/agentgarden",
-      "author": "justinneuman",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.nathanbaschez.com/writing/factories": {
-      "url": "https://www.nathanbaschez.com/writing/factories",
-      "author": "rmason",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988": {
-      "url": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/",
-      "author": "nephihaha",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 6,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization": {
-      "url": "https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization",
-      "author": "throwaway6734",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history": {
-      "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
-      "author": "taubek",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
+        "likes": 149,
+        "replies": 82,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
@@ -341,25 +302,103 @@
       }
     },
     "https://news.ycombinator.com/item": {
-      "url": "https://news.ycombinator.com/item?id=50970720",
-      "author": "ytxm",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "author": "vivalareda",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 17,
-        "replies": 12,
+        "likes": 5,
+        "replies": 4,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
         "bookmarks": 0
       }
     },
-    "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly": {
-      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
-      "author": "jacobgold",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+    "https://www.polygon.com/epic-games-terms-of-service-update-ai-training": {
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "author": "dagmx",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
-        "likes": 18,
+        "likes": 10,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "author": "pcvarmint",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 353,
+        "replies": 66,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://muse.jhu.edu/verify": {
+      "url": "https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=9677715",
+      "author": "Futurebot",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 2,
         "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn": {
+      "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+      "author": "alwillis",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 3,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://danclark.org/blog/anthropic-verified-ai-guardrails": {
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "author": "zanek",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 474,
+        "replies": 160,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "author": "Nilay Patel",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "author": "Robert Hart",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
+      "metrics": {
+        "likes": 0,
+        "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "views": 0,
@@ -369,7 +408,7 @@
     "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "author": "David Pierce",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -382,7 +421,7 @@
     "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "author": "Andrew Webster",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -395,7 +434,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "author": "Jay Peters",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -408,7 +447,7 @@
     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "author": "Jay Peters",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -421,7 +460,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "author": "Robert Hart",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -434,20 +473,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "author": "Justine Calma",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "author": "Robert Hart",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -460,20 +486,7 @@
     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": {
       "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "author": "Lauren Feiner",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "author": "Stevie Bonifield",
-      "captured_at": "2026-12-20T05:48:38.387751+00:00",
+      "captured_at": "2026-12-21T06:40:33.254808+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
