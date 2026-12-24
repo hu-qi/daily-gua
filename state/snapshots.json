@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "captured_at": "2026-12-23T06:47:14.119579+00:00",
+  "captured_at": "2026-12-24T06:55:47.669674+00:00",
   "posts": {
-    "https://jayaragul.github.io/THE_VISSION": {
-      "url": "https://jayaragul.github.io/THE_VISSION/",
-      "author": "jayaragul001",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+    "https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "author": "Benjamin Riley",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
-        "likes": 1,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -15,12 +15,12 @@
         "bookmarks": 0
       }
     },
-    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "author": "SockThief",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+    "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "author": "Jess Weatherbed",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
-        "likes": 6,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -28,12 +28,12 @@
         "bookmarks": 0
       }
     },
-    "https://dbshifts.com/demo": {
-      "url": "https://dbshifts.com/demo",
-      "author": "sagar_21",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "author": "Emma Roth",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
-        "likes": 1,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -41,12 +41,12 @@
         "bookmarks": 0
       }
     },
-    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108": {
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "author": "mikkelholm",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "author": "Jess Weatherbed",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
-        "likes": 3,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -54,298 +54,12 @@
         "bookmarks": 0
       }
     },
-    "https://polyhelper.ai/research/ai-team-on-a-phone": {
-      "url": "https://polyhelper.ai/research/ai-team-on-a-phone/",
-      "author": "vchernets",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "author": "Robert Hart",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://colleo.ideastone.tech": {
-      "url": "https://colleo.ideastone.tech/",
-      "author": "pinyen_cheng",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82": {
-      "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82",
-      "author": "1659447091",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://nvd.nist.gov/vuln/detail/cve-2026-138442": {
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
-      "author": "achow",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf": {
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "author": "binarynate",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 12,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "x:2135505059924656192": {
-      "url": "https://twitter.com/saprmarks/status/2135505059924656192",
-      "author": "ivanovm",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 7,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai": {
-      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "author": "geox",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 9,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/LiamProsser77/gronnfalk": {
-      "url": "https://github.com/LiamProsser77/gronnfalk",
-      "author": "Gronnfalk",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://recued.github.io/inbox-over-christmas/code.html": {
-      "url": "https://recued.github.io/inbox-over-christmas/code.html",
-      "author": "recued",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 5,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/riponcm/CharAI": {
-      "url": "https://github.com/riponcm/CharAI",
-      "author": "wslh",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 6,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft": {
-      "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
-      "author": "eigenBasis",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 5,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools": {
-      "url": "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools/",
-      "author": "kkk4seis",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22": {
-      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-      "author": "kiriberty",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 8,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb": {
-      "url": "https://www.lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb/",
-      "author": "kiriberty",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://chicken.fluphies.dev": {
-      "url": "https://chicken.fluphies.dev/",
-      "author": "fluphies",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/awesomic/awesomic": {
-      "url": "https://github.com/awesomic/awesomic",
-      "author": "mehal",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare": {
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "author": "gmays",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 5,
-        "replies": 2,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.youtube.com/watch": {
-      "url": "https://www.youtube.com/watch?v=Tms2NENf1uY",
-      "author": "rendx",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://pbs.twimg.com/media/HaKehUyXYAE3k36": {
-      "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium",
-      "author": "nthypes",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 9,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://news.ycombinator.com/item": {
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "author": "brushfoot",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 375,
-        "replies": 37,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc": {
-      "url": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
-      "author": "azhenley",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 4,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/saeed-mh/amt-pilot": {
-      "url": "https://github.com/saeed-mh/amt-pilot",
-      "author": "saeedmohh10",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://arena.salihy.com": {
-      "url": "https://arena.salihy.com",
-      "author": "yildirim",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 2,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -356,7 +70,20 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "author": "Stevie Bonifield",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
+      "metrics": {
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      }
+    },
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "author": "Victoria Song",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -369,7 +96,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "author": "Robert Hart",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -382,7 +109,7 @@
     "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -395,85 +122,7 @@
     "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "author": "Lauren Feiner",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "author": "Hayden Field",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": {
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "author": "Nilay Patel",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "author": "Richard Lawler",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "author": "Elizabeth Lopatto",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "author": "Jess Weatherbed",
-      "captured_at": "2026-12-23T06:47:14.119579+00:00",
+      "captured_at": "2026-12-24T06:55:47.669674+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
