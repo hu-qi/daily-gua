@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:55:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:15:25 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-25 · AI 找核试、克隆自己、HelloFresh 泄露</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-25.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-25.md</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 +0000</pubDate>
+      <description>AI 找核试、克隆自己、HelloFresh 泄露（吃瓜指数 43/100 · 温）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-24 · 数学家喊话 OpenAI 亮出推导过程</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-24.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-05.md</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：YouTube to exclude AI-generat…（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-12-04 · 仅链接汇总：AI Agents Enable Mass Profili…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-04.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-04.md</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：AI Agents Enable Mass Profili…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>
