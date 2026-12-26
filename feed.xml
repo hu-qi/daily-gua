@@ -5,8 +5,15 @@
     <link>https://hu-qi.github.io/daily-gua</link>
     <description>每天北京时间 09:00，自动整理科技 / AI 圈当天最热的一个瓜。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:15:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:53:21 +0000</lastBuildDate>
     <atom:link href="https://hu-qi.github.io/daily-gua/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>🍉 每日一瓜 2026-12-26 · 伊朗放话：若开战将摧毁美国AI设施</title>
+      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-26.md</link>
+      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-26.md</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>伊朗放话：若开战将摧毁美国AI设施（吃瓜指数 50/100 · 温）</description>
+    </item>
     <item>
       <title>🍉 每日一瓜 2026-12-25 · AI 找核试、克隆自己、HelloFresh 泄露</title>
       <link>https://hu-qi.github.io/daily-gua/gua/2026-12-25.md</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-06.md</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
       <description>仅链接汇总：Effective Altruism Is Too Tie…（吃瓜指数 10/100 · 微）</description>
-    </item>
-    <item>
-      <title>🍉 每日一瓜 2026-12-05 · 仅链接汇总：YouTube to exclude AI-generat…</title>
-      <link>https://hu-qi.github.io/daily-gua/gua/2026-12-05.md</link>
-      <guid isPermaLink="true">https://hu-qi.github.io/daily-gua/gua/2026-12-05.md</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
-      <description>仅链接汇总：YouTube to exclude AI-generat…（吃瓜指数 10/100 · 微）</description>
     </item>
   </channel>
 </rss>
