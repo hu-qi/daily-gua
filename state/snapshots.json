@@ -1,364 +1,13 @@
 {
   "version": 1,
-  "captured_at": "2026-12-31T07:34:43.945802+00:00",
+  "captured_at": "2027-01-01T07:47:10.910463+00:00",
   "posts": {
-    "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a": {
-      "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a",
-      "author": "thm",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "author": "Justine Calma",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://joinaigamejam.com": {
-      "url": "https://joinaigamejam.com/",
-      "author": "doctaj",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "x:2138461022159827355": {
-      "url": "https://twitter.com/rememberlenny/status/2138461022159827355",
-      "author": "azhenley",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://news.ycombinator.com/item": {
-      "url": "https://news.ycombinator.com/item?id=51129320",
-      "author": "lyseverian",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 4,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/Parad0x-Labs/vool": {
-      "url": "https://github.com/Parad0x-Labs/vool",
-      "author": "parad0x_labs",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://benarent.co.uk/blog/ai-homelab-two-years-later": {
-      "url": "https://benarent.co.uk/blog/ai-homelab-two-years-later/",
-      "author": "benarent",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.metasnake.com/blog/21-billion-ai-tokens.html": {
-      "url": "https://www.metasnake.com/blog/21-billion-ai-tokens.html",
-      "author": "__mharrison__",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://sekor.eu.org/vibe-ml": {
-      "url": "https://sekor.eu.org/vibe-ml/",
-      "author": "modinfo",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://realdetector.ai/agents": {
-      "url": "https://realdetector.ai/agents",
-      "author": "jommas",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://grrrds.com": {
-      "url": "https://grrrds.com/",
-      "author": "dotco",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb": {
-      "url": "https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb",
-      "author": "ariskos",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": {
-      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-      "author": "rectang",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/eliyastein/prometheus.md": {
-      "url": "https://github.com/eliyastein/prometheus.md",
-      "author": "prettyblocks",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://sashko.dev/local-ai-macbook-air": {
-      "url": "https://sashko.dev/local-ai-macbook-air/",
-      "author": "djmashko2",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://sgyal.ai": {
-      "url": "https://sgyal.ai/",
-      "author": "jgrant27",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://gitverdict.dev/notes/bubblewrap-ai-review": {
-      "url": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
-      "author": "sidewinderd",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 1,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.youtube.com/watch": {
-      "url": "https://www.youtube.com/watch?v=4f1M99meWOo",
-      "author": "mm321",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm": {
-      "url": "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm/",
-      "author": "_mpn_",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://openfactory.agently.dev": {
-      "url": "https://openfactory.agently.dev/",
-      "author": "handfuloflight",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653": {
-      "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
-      "author": "jwstillwater",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047": {
-      "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
-      "author": "makerdiety",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 6,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/Hilo-Inc/ai-cli-usage": {
-      "url": "https://github.com/Hilo-Inc/ai-cli-usage",
-      "author": "Kazamai",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 3,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30": {
-      "url": "https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30",
-      "author": "m3llowf3llow86",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft": {
-      "url": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
-      "author": "pier25",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 4,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai": {
-      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-      "author": "andsoitis",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 13,
-        "replies": 12,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab": {
-      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
-      "author": "bookofjoe",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 7,
-        "replies": 3,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote": {
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "author": "waingake",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 60,
-        "replies": 66,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value": {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-      "author": "priadeshmukh",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 2,
+        "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -369,7 +18,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "author": "Allison Johnson",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -382,7 +31,7 @@
     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -395,7 +44,7 @@
     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -408,7 +57,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "author": "Richard Lawler",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -421,7 +70,7 @@
     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "author": "Lauren Feiner",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -434,7 +83,7 @@
     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -447,7 +96,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "author": "Jess Weatherbed",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -460,20 +109,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "author": "Elizabeth Lopatto",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
-      "metrics": {
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "views": 0,
-        "bookmarks": 0
-      }
-    },
-    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "author": "Emma Roth",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
@@ -486,7 +122,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "author": "Hayden Field",
-      "captured_at": "2026-12-31T07:34:43.945802+00:00",
+      "captured_at": "2027-01-01T07:47:10.910463+00:00",
       "metrics": {
         "likes": 0,
         "replies": 0,
